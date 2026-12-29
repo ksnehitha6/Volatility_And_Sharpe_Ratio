@@ -1,5 +1,5 @@
 
-# Project 02 — Volatility and Sharpe Ratio
+# Volatility and Sharpe Ratio
 
 ## Objective
 Calculate annualized returns, volatility and Sharpe ratios for five stocks and investigate the effect of changing the historical starting date.
